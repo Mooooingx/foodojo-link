@@ -13,3 +13,4 @@ grandmonday-agoda | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=
 grandmonday-official | https://hotel-monday.com/resort/maihama/ | GRAND MONdayリゾート 東京ベイ舞浜（公式）
 aloft-bali-kuta | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=22572548 | Aloft Bali Kuta at Beachwalk |
 marriott-amex | https://americanexpress.com/ja-jp/referral/marriott-bonvoy?ref=mIYUDVP4F&CPID=100647763 | マリオットボンヴォイ・アメックス（紹介） |
+jumeirah-bali | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=40316042 | ジュメイラ・バリ | SWQ9hbRcU1M
