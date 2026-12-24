@@ -1,16 +1,29 @@
 # アゴダなどの短いリンク：短い名前 | URL | 表示する名前 | 動画ID(任意・サムネに使う)
 # 短い名前は英小文字・数字・ハイフンだけ（11文字ちょうどはNG）
-mirior-myeongdong | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=1120227 | ミリオレホテルソウル明洞 |
-henna-myeongdong | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=22137582 | 変なホテル ソウル明洞 | Izp7u3u6ues
-voco-myeongdong | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=1193567 | voco ソウル明洞 |
+mirior-myeongdong | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D1120227 | ミリオレホテルソウル明洞 |
+henna-myeongdong | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D22137582 | 変なホテル ソウル明洞 | Izp7u3u6ues
+voco-myeongdong | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D1193567 | voco ソウル明洞 |
 voco-expedia | https://expedia.com/affiliate/u4a2mgm | voco ソウル明洞（エクスペディア） |
-splaisir-myeongdong | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=1110738 | 相鉄ホテルズ ザ・スプラジール ソウル明洞 |
+splaisir-myeongdong | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D1110738 | 相鉄ホテルズ ザ・スプラジール ソウル明洞 |
 splaisir-expedia | https://expedia.stay22.com/foodojo/M39b6DLPQ7 | 相鉄ホテルズ ザ・スプラジール ソウル明洞（エクスペディア） |
 splaisir-trip | https://trip.stay22.com/foodojo/TiMiVLtTzw | 相鉄ホテルズ ザ・スプラジール ソウル明洞（Trip.com） |
 splaisir-booking | https://booking.stay22.com/foodojo/LC3KN3LOlb | 相鉄ホテルズ ザ・スプラジール ソウル明洞（Booking.com） |
 grandmonday-maihama | https://go.stay22.com/foodojo/Kt0bzllTts | GRAND MONdayリゾート 東京ベイ舞浜 | uOZ0xVrkR94
-grandmonday-agoda | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=86403664 | GRAND MONdayリゾート 東京ベイ舞浜（Agoda）
+grandmonday-agoda | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D86403664 | GRAND MONdayリゾート 東京ベイ舞浜（Agoda）
 grandmonday-official | https://hotel-monday.com/resort/maihama/ | GRAND MONdayリゾート 東京ベイ舞浜（公式）
-aloft-bali-kuta | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=22572548 | Aloft Bali Kuta at Beachwalk |
+aloft-bali-kuta | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D22572548 | Aloft Bali Kuta at Beachwalk |
 marriott-amex | https://americanexpress.com/ja-jp/referral/marriott-bonvoy?ref=mIYUDVP4F&CPID=100647763 | マリオットボンヴォイ・アメックス（紹介） |
-jumeirah-bali | https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1939950&hl=ja-jp&hid=40316042 | ジュメイラ・バリ | SWQ9hbRcU1M
+jumeirah-bali | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D40316042 | ジュメイラ・バリ | SWQ9hbRcU1M
+gracery-seoul | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D4898259 | ホテルグレイスリー ソウル | DJpj9nXvfS4
+royal-hotel-seoul | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D43230 | ロイヤルホテル ソウル | xh7uxv5hwCU
+ibis-myeongdong | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D76390 | イビス アンバサダー ソウル明洞 | o-09k54NFq4
+hotel-vert | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D47262506 | Hotel Vert（ホテル バート） | 2fdRl44hFqw
+uh-suite-myeongdong | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D26131164 | UH Suite 明洞 | qkp9a5pKJGs
+skypark-dongdaemun | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D1242580 | スカイパーク キングスタウン 東大門 | MgfAlrGK7jA
+short-stories-la | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D184033 | ショート ストーリーズ ホテル（ロサンゼルス） | dj8wA6-wYsA
+ayana-resort-bali | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D6504 | アヤナ リゾート バリ | j1exbvZLN5Y
+rimba-ayana-bali | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D489045 | リンバ by アヤナ バリ | j1exbvZLN5Y
+ayana-segara-bali | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D35461774 | アヤナ セガラ バリ | j1exbvZLN5Y
+aloft-gangnam | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D720557 | アロフト ソウル 江南 | fE20zPtQjMo
+potatohead-bali | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D11295575 | ポテトヘッド・スミニャック | o_a3tkoiRhM
+ananti-gangnam | https://www.stay22.com/allez/agoda?aid=foodojo&campaign=youtube_description&link=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fsearch%3Fselectedproperty%3D46853981 | アナンティ アット 江南 | 7Rw0Oq2uUyg

@@ -118,7 +118,7 @@ def build_links():
         title = parts[2] if len(parts) > 2 and parts[2] else 'FOODOJO'
         vid = parts[3] if len(parts) > 3 else ''
         host = re.sub(r'^www\.', '', urllib.parse.urlparse(url).netloc)
-        site = 'アゴダ' if 'agoda' in host else ('楽天トラベル' if 'rakuten' in host else ('Booking.com' if 'booking' in host else host))
+        site = 'アゴダ' if 'agoda' in host or '/allez/agoda' in url else ('楽天トラベル' if 'rakuten' in host else ('Booking.com' if 'booking' in host else host))
         img = ''
         if re.fullmatch(r'[\w-]{11}', vid):
             img = '<meta property="og:image" content="https://i.ytimg.com/vi/%s/hqdefault.jpg">\n' % vid
